@@ -1,10 +1,12 @@
 🎤 YouTube Video Downloader Using Voice Commands
 
+
 🧠 Overview
 
 The YouTube Video Downloader Using Voice Commands project allows users to download YouTube videos hands-free using voice control.
 By integrating speech recognition with video downloading, users can simply speak the video name or URL, and the program will automatically fetch and download it.
 This project is designed for quick, user-friendly, and efficient downloading using only your voice.
+
 
  
 ⚙️ Features
@@ -14,6 +16,7 @@ This project is designed for quick, user-friendly, and efficient downloading usi
 ✅ Provides real-time voice feedback and progress updates
 ✅ Simple and efficient Python implementation
 ✅ Saves downloaded videos automatically to a chosen folder
+
 
 
 🧩 Technologies Used
@@ -27,6 +30,7 @@ pytube – to download YouTube videos
 pyttsx3 – for text-to-speech feedback
 
 pyaudio – for microphone input
+
 
 
 🚀 How to Run
@@ -51,11 +55,13 @@ python voice_youtube_downloader.py
 Example: “Download Despacito official video”
 
 
+
 🎯 Expected Output
 
 ✔️ Voice command is recognized correctly
 ✔️ Selected YouTube video is downloaded automatically
 ✔️ Voice feedback confirms completion
+
 
 
 📚 Future Enhancements
@@ -65,9 +71,12 @@ Example: “Download Despacito official video”
 🔹 Add progress bar visualization in GUI
 🔹 Integrate with a simple graphical interface using Tkinter or PyQt
 
+
+
 👩‍💻 Author
 
 Sai Prasanna Virodhula 📍 CSE Student @ Pragati Engineering College 
+
 
 
 📝 License
