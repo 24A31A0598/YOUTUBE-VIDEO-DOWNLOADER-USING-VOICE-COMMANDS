@@ -1,84 +1,99 @@
-🎤 YouTube Video Downloader Using Voice Commands
+# YouTube Video Downloader Using Voice Commands
 
+A Python-based project that allows users to download YouTube videos using voice commands. It uses speech recognition to understand user instructions and text-to-speech to provide audio feedback.
 
-🧠 Overview
+## Features
 
-The YouTube Video Downloader Using Voice Commands project allows users to download YouTube videos hands-free using voice control.
-By integrating speech recognition with video downloading, users can simply speak the video name or URL, and the program will automatically fetch and download it.
-This project is designed for quick, user-friendly, and efficient downloading using only your voice.
+- Voice-based interaction.
+- Speech recognition for user commands.
+- Text-to-speech audio responses.
+- Download videos using `yt-dlp`.
+- Supports entering a video URL through speech or clipboard.
+- Saves downloaded videos in a local downloads folder.
 
+## Technologies Used
 
- 
-⚙️ Features
+- Python 3
+- SpeechRecognition
+- PyAudio
+- pyttsx3
+- yt-dlp
+- Pyperclip
 
-✅ Accepts voice commands to search or download videos
-✅ Supports multiple video qualities and formats
-✅ Provides real-time voice feedback and progress updates
-✅ Simple and efficient Python implementation
-✅ Saves downloaded videos automatically to a chosen folder
+## Project Structure
 
+```text
+YouTube-Downloader-Voice-Command-Project/
+│
+├── downloads/
+├── voice_youtube_downloader.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 
+## Installation and Setup
 
-🧩 Technologies Used
+### 1. Clone the repository
 
-Python
+```bash
+git clone https://github.com/24A31A0598/YOUTUBE-VIDEO-DOWNLOADER-USING-VOICE-COMMANDS.git
+```
 
-SpeechRecognition – to capture and process voice input
+### 2. Navigate to the project folder
 
-pytube – to download YouTube videos
+```bash
+cd YOUTUBE-VIDEO-DOWNLOADER-USING-VOICE-COMMANDS
+```
 
-pyttsx3 – for text-to-speech feedback
+### 3. Create a virtual environment
 
-pyaudio – for microphone input
+```bash
+python3 -m venv venv
+```
 
+### 4. Activate the virtual environment
 
+```bash
+source venv/bin/activate
+```
 
-🚀 How to Run
+### 5. Install dependencies
 
-1️⃣ Clone the repository
+```bash
+pip install -r requirements.txt
+```
 
-git clone https://github.com/<your-username>/YouTube-Downloader-Voice-Command.git
+### 6. Run the project
 
-2️⃣ Navigate to the project folder
-
-cd YouTube-Downloader-Voice-Command
-
-3️⃣ Install dependencies
-
-pip install pytube SpeechRecognition pyttsx3 pyaudio
-
-4️⃣ Run the project
-
+```bash
 python voice_youtube_downloader.py
+```
 
-🎙️ Speak the video name or paste the YouTube URL when prompted!
-Example: “Download Despacito official video”
+## How It Works
 
+1. Start the Python application.
+2. Speak the command `download`.
+3. Choose `clipboard` or `speak` when prompted.
+4. Provide the YouTube video URL.
+5. The application processes the URL and attempts to download the video.
+6. The downloaded file is saved in the `downloads` folder.
 
+## Requirements
 
-🎯 Expected Output
+- Python 3 installed.
+- Working microphone.
+- Internet connection.
+- Required Python packages.
+- Linux audio dependencies may be needed for microphone and speech output.
 
-✔️ Voice command is recognized correctly
-✔️ Selected YouTube video is downloaded automatically
-✔️ Voice feedback confirms completion
+## Disclaimer
 
+This project is intended for educational purposes. Download only content you own or have permission to download, and follow the applicable platform terms and copyright laws.
 
+## Author
 
-📚 Future Enhancements
+**Sai Prasanna Virodhula**
 
-🔹 Add playlist download support
-🔹 Enable voice-based video quality selection
-🔹 Add progress bar visualization in GUI
-🔹 Integrate with a simple graphical interface using Tkinter or PyQt
-
-
-
-👩‍💻 Author
-
-Sai Prasanna Virodhula 📍 CSE Student @ Pragati Engineering College 
-
-
-
-📝 License
-
-This project is open-source and available under the MIT License.
+GitHub: [@24A31A0598](https://github.com/24A31A0598)
